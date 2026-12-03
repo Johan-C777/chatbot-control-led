@@ -364,9 +364,10 @@ Esperando comandos de voz...
 
 ### 2. Chatbot
 
-Desde el computador se ejecuta:
+Desde el computador, dentro de `Tarea_3_Chatbot_LED/`, se instalan las dependencias y se ejecuta:
 
 ```bash
+pip install -r requirements.txt
 python -m streamlit run chatbot_led.py
 ```
 
